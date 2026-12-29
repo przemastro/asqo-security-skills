@@ -1,17 +1,17 @@
 # audit-log-review
 
-## Wejście
+## Input
 
-Zanonimizowane decyzje ASQO.
+Anonymized ASQO decisions.
 
-## Zadanie
+## Task
 
-Zestaw liczby odmów i zatrzymań według obszaru.
+Count denials and stops by area.
 
-## Wynik
+## Output
 
-Podsumowanie z okresem obserwacji i lukami w danych.
+Summarize the results, the observation period and any gaps in the data.
 
-## Ograniczenia
+## Constraints
 
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
+Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.

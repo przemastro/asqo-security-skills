@@ -1,17 +1,17 @@
 # device-baseline
 
-## Wejście
+## Input
 
-Dwa zatwierdzone zestawienia ustawień urządzenia.
+Two approved snapshots of device settings.
 
-## Zadanie
+## Task
 
-Porównaj stan tych samych ustawień bez zmieniania konfiguracji.
+Compare the same settings across both snapshots without changing the device configuration.
 
-## Wynik
+## Output
 
-Lista zmian wymagających sprawdzenia.
+List the changes that need review.
 
-## Ograniczenia
+## Constraints
 
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
+Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.

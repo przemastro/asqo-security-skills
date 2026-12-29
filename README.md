@@ -1,10 +1,10 @@
 # ASQO · Security Assistant
 
-Dziennik ASQO. W planie audyt urządzeń.
+Review the ASQO audit log and plan device security checks.
 
-## Planowane skille
+## Planned skills
 
 - [audit-log-review](skills/audit-log-review/SKILL.md)
 - [device-baseline](skills/device-baseline/SKILL.md)
 
-Status DRAFT. Specyfikacje nie nadają uprawnień i nie zawierają kodu wykonawczego. Nie umieszczaj tutaj danych osobistych, kluczy ani dzienników urządzeń.
+These specifications are drafts (DRAFT). They grant no permissions and contain no executable code. Keep personal data, keys and device logs out of this repository.

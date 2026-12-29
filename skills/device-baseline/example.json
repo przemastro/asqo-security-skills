@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "settings": [
+    {
+      "name": "USB",
+      "before": "off",
+      "after": "on"
+    }
+  ]
+}

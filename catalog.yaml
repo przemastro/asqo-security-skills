@@ -1,0 +1,11 @@
+catalog_version: 1
+repository: przemastro/asqo-security-skills
+skills:
+  - id: audit-log-review
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/audit-log-review/SKILL.md
+  - id: device-baseline
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/device-baseline/SKILL.md

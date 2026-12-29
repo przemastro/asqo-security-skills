@@ -1,29 +1,17 @@
 ---
 name: audit-log-review
 version: 0.1.0
-description: Decyzje według obszaru i okresu
+description: Summarize access decisions by area and date range
 ---
-# audit-log-review
+# Summarize access decisions by area and date range
 
-## Wejście
+Use anonymized ASQO decisions and dates in YYYY-MM-DD format. The report counts DENY and STOP decisions for each area within the specified period. The source determines completeness.
 
-Zanonimizowane decyzje ASQO.
+## Local processing
 
-## Zadanie
+Use only approved, anonymized input. Omit personal details, credentials, device identifiers, and raw logs. The skill returns text without connecting to a network, storing data, or accessing devices.
 
-Zestaw liczby odmów i zatrzymań według obszaru.
-
-## Wynik
-
-Podsumowanie z okresem obserwacji i lukami w danych.
-
-## Ograniczenia
-
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
-
-## Pilot lokalny 0.1.0
-
-Decyzje według obszaru i okresu. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+## Synthetic example
 
 ```json
 {
@@ -39,6 +27,4 @@ Decyzje według obszaru i okresu. Wejściem jest obiekt JSON według przykładu.
 }
 ```
 
-Test z katalogu skilla — `node --test skill.test.mjs`.
-
-Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs audit-log-review`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs audit-log-review dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.
+Run `node --test skill.test.mjs` from this directory. From the repository root, run `node pilot.mjs audit-log-review` for the synthetic example. To use an approved, sanitized input file, run `node pilot.mjs audit-log-review input.json`.

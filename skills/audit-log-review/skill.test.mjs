@@ -16,3 +16,9 @@ test('audit-log-review · example and contract',async()=>{
 test('audit-log-review · missing or inconsistent data',async()=>{
  for(const bad of [null,{},[],{"from":"2026-01-05","to":"2025-01-01","entries":[{"date":"2026-01-05","area":"vault","decision":"DENY"}]}])await assert.rejects(execute(bad))
 })
+
+test('unrecognized area labels are hidden',async()=>{
+ const out=await execute({...sample,entries:[{...sample.entries[0],area:'aliasA'}]})
+ assert.doesNotMatch(out,/aliasA/)
+ assert.match(out,/Area #1/)
+})

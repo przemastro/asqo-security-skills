@@ -1,29 +1,17 @@
 ---
 name: device-baseline
 version: 0.1.0
-description: Porównanie zatwierdzonych ustawień jednego urządzenia
+description: Compare two authorized snapshots of device settings
 ---
-# device-baseline
+# Compare two authorized snapshots of device settings
 
-## Wejście
+Provide one approved device snapshot pair. Include only generic setting labels and non-sensitive state labels. Missing readings remain unknown. The report flags differences for review.
 
-Dwa zatwierdzone zestawienia ustawień urządzenia.
+## Local processing
 
-## Zadanie
+Use only approved, anonymized input. Omit personal details, credentials, device identifiers, and raw logs. The skill returns text without connecting to a network, storing data, or accessing devices.
 
-Porównaj stan tych samych ustawień bez zmieniania konfiguracji.
-
-## Wynik
-
-Lista zmian wymagających sprawdzenia.
-
-## Ograniczenia
-
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
-
-## Pilot lokalny 0.1.0
-
-Porównanie zatwierdzonych ustawień jednego urządzenia. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+## Synthetic example
 
 ```json
 {
@@ -38,6 +26,4 @@ Porównanie zatwierdzonych ustawień jednego urządzenia. Wejściem jest obiekt 
 }
 ```
 
-Test z katalogu skilla — `node --test skill.test.mjs`.
-
-Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs device-baseline`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs device-baseline dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.
+Run `node --test skill.test.mjs` from this directory. From the repository root, run `node pilot.mjs device-baseline` for the synthetic example. To use an approved, sanitized input file, run `node pilot.mjs device-baseline input.json`.

@@ -16,3 +16,9 @@ test('device-baseline · example and contract',async()=>{
 test('device-baseline · missing or inconsistent data',async()=>{
  for(const bad of [null,{},[],{"approved":false,"settings":[{"name":"USB","before":"off","after":"on"}]}])await assert.rejects(execute(bad))
 })
+
+test('custom device labels and values stay private',async()=>{
+ const out=await execute({approved:true,settings:[{name:'aliasA',before:'aliasB',after:'aliasC'}]})
+ assert.doesNotMatch(out,/aliasA|aliasB|aliasC/)
+ assert.match(out,/changed · review/)
+})

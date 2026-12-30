@@ -1,0 +1,13 @@
+{
+  "own": true,
+  "checkedAt": "2026-12-29",
+  "status": "ok",
+  "alerts": [
+    {
+      "id": "a",
+      "kind": "account",
+      "severity": "high",
+      "trace": "x"
+    }
+  ]
+}

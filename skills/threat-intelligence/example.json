@@ -1,0 +1,24 @@
+{
+  "own": true,
+  "checkedAt": "2026-12-29",
+  "status": "ok",
+  "products": [
+    "Demo Editor"
+  ],
+  "advisories": [
+    {
+      "id": "D-01",
+      "source": "example.org",
+      "product": "Demo Editor",
+      "severity": "high",
+      "published": "2026-12-28"
+    },
+    {
+      "id": "D-02",
+      "source": "example.org",
+      "product": "Other Product",
+      "severity": "critical",
+      "published": "2026-12-28"
+    }
+  ]
+}
